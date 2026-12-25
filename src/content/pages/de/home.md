@@ -1,7 +1,9 @@
 ---
-description: Jason Tu – Mathematikstudent, Open-Source-Entwickler und App-Entwickler.
+description: Tu Systems Lab ist ein unabhängiges Forschungslabor von Jason Tu. Es untersucht, wie autonome Coding-Agenten echte Software über mehrere Tage debuggen, verifizieren und warten.
 ---
 
-Ich bin Jason Tu und studiere Mathematik und Data Analytics an der Ohio State University. Ich arbeite an drei Dingen nebeneinander: mathematischer Forschung, Open-Source-Systemcode in Rust und Apps für Apple-Plattformen, die ich baue, weil ich sie selbst benutzen will. Daraus ist ein viertes entstanden: die Werkzeuge, mit denen ich mit KI-Agenten arbeite.
+Tu Systems Lab ist ein unabhängiges Forschungslabor, gegründet von Jason Tu. Wir untersuchen, wie autonome Coding-Agenten echte Software über Zeiträume von mehreren Tagen debuggen, verifizieren und warten.
 
-Diese Seite zeigt das ganze Bild: was ich gebaut habe, woran ich gerade arbeite, und Notizen darüber, wie ich denke und arbeite.
+Das Labor geht von ausgelieferter Software aus: dem Rust-Webframework hotaru und seiner MQTT-Crate, nativen Apps für Apple-Plattformen und der Agent-Infrastruktur, die Jason täglich nutzt. Diese Repositories sind die Testfelder.
+
+Die Forschungsfrage ist bewusst eng gefasst: Kann ein Coding-Agent über Tage des Debuggens korrekt bleiben, statt nur in einem einzelnen Schritt einen beeindruckenden Patch zu liefern?

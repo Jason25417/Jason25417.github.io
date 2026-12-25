@@ -3,7 +3,7 @@ import type { Dictionary } from './en';
 const es: Dictionary = {
   site: {
     description:
-      'Jason Tu: estudiante de matemáticas, colaborador de código abierto y desarrollador de apps. Lo que he hecho, lo que hago ahora y notas sobre cómo trabajo.',
+      'Tu Systems Lab: laboratorio de investigación independiente que estudia cómo los agentes de programación autónomos depuran, verifican y mantienen software real durante varios días.',
   },
   a11y: {
     skip: 'Saltar al contenido',
@@ -12,6 +12,7 @@ const es: Dictionary = {
   },
   nav: {
     home: 'Inicio',
+    lab: 'Laboratorio',
     work: 'Trabajo',
     notes: 'Notas',
     now: 'Ahora',

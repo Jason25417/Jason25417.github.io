@@ -1,7 +1,9 @@
 ---
-description: Jason Tu：数学系学生、开源贡献者、应用开发者。
+description: Tu Systems Lab 是一家独立研究实验室，由 Jason Tu 创办，研究自主 coding agent 如何跨越多日周期，在真实软件上持续调试、验证与维护。
 ---
 
-我是 Jason Tu，在俄亥俄州立大学读数学和数据分析。我同时做三件事：数学研究、用 Rust 写的开源系统代码，以及因为自己想用才做的 Apple 平台应用。从这三件事里又长出了第四件：我和 AI agent 协作时用的那套工具。
+Tu Systems Lab 是一家独立研究实验室，由 Jason Tu 创办。我们研究自主 coding agent 如何跨越多日周期，在真实软件上持续调试、验证与维护。
 
-这个网站放的是完整的我：做过什么、现在在做什么，以及关于我怎么思考和工作的笔记。
+实验室从真正交付的软件出发：hotaru Rust Web 框架及 MQTT crate、原生 Apple 平台应用，以及 Jason 每天使用的 agent 基础设施。这些代码库就是试验场。
+
+研究问题刻意保持聚焦：coding agent 能否在持续数日的调试中保持正确，而不只是在单步任务里交出一份漂亮的补丁？

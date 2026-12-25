@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import {
+  localeStaticPaths,
+  useTranslations,
+  type Locale,
+} from '../../../i18n';
+import { labContent } from '../../../data/lab';
+
+export const getStaticPaths = localeStaticPaths;
+
+const { locale } = Astro.props as { locale: Locale };
+const t = useTranslations(locale);
+const copy = locale === 'zh' ? labContent.zh : labContent.en;
+const isFallback = locale !== copy.lang;
+const translatedIn = Object.values(labContent).map((item) => item.lang);
+const contentLang = isFallback ? copy.lang : undefined;
+---
+
+<BaseLayout
+  title={t.nav.lab}
+  description={copy.description}
+  translatedIn={translatedIn}
+  canonicalLocale={copy.lang}
+>
+  <header class="page-head lab-head">
+    <p class="eyebrow" lang={contentLang}>{copy.eyebrow}</p>
+    <h1 lang={contentLang}>{copy.heading}</h1>
+    <p class="lede" lang={contentLang}>{copy.lede}</p>
+    {isFallback && <p class="notice">{t.common.englishOnly}</p>}
+  </header>
+
+  <div class="index lab-index">
+    <section class="row lab-row" aria-labelledby="lab-thesis">
+      <h2 class="row-label" id="lab-thesis" lang={contentLang}>
+        {copy.thesisLabel}
+      </h2>
+      <div class="row-body" lang={contentLang}>
+        <p class="lab-statement">{copy.thesisTitle}</p>
+        <p class="lab-prose">{copy.thesisBody}</p>
+      </div>
+    </section>
+
+    <section class="row lab-row" aria-labelledby="lab-threads">
+      <h2 class="row-label" id="lab-threads" lang={contentLang}>
+        {copy.threadsLabel}
+      </h2>
+      <div class="row-body" lang={contentLang}>
+        <ul class="lab-threads">
+          {
+            copy.threads.map((thread) => (
+              <li>
+                <h3>{thread.title}</h3>
+                <p>{thread.body}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section class="row lab-row" aria-labelledby="lab-artifacts">
+      <h2 class="row-label" id="lab-artifacts" lang={contentLang}>
+        {copy.artifactsLabel}
+      </h2>
+      <div class="row-body" lang={contentLang}>
+        <ul class="lab-artifacts">
+          {
+            copy.artifacts.map((artifact) => (
+              <li>
+                <div class="lab-artifact-head">
+                  <h3>{artifact.title}</h3>
+                  <span class="lab-artifact-meta">{artifact.meta}</span>
+                </div>
+                <p>{artifact.body}</p>
+                {artifact.links.length > 0 && (
+                  <ul class="links">
+                    {artifact.links.map((item) => (
+                      <li>
+                        <a href={item.href}>{item.label}</a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section class="row lab-row" aria-labelledby="lab-collaboration">
+      <h2 class="row-label" id="lab-collaboration" lang={contentLang}>
+        {copy.collaborationLabel}
+      </h2>
+      <div class="row-body" lang={contentLang}>
+        <p class="lab-statement lab-statement--small">{copy.collaborationTitle}</p>
+        <p class="lab-prose">{copy.collaborationBody}</p>
+        <p class="lab-contact">
+          <span>{copy.contactLabel}</span>
+          <a href={`mailto:${copy.contactEmail}`}>{copy.contactEmail}</a>
+        </p>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

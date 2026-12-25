@@ -12,7 +12,7 @@
 const en = {
   site: {
     description:
-      'Jason Tu — mathematics student, open-source contributor, and app developer. What I have made, what I am doing now, and notes on how I work.',
+      'Tu Systems Lab — an independent research lab studying how autonomous coding agents debug, verify, and maintain real software over multi-day horizons.',
   },
   a11y: {
     skip: 'Skip to content',
@@ -21,6 +21,7 @@ const en = {
   },
   nav: {
     home: 'Home',
+    lab: 'Lab',
     work: 'Work',
     notes: 'Notes',
     now: 'Now',

@@ -1,7 +1,9 @@
 ---
-description: Jason Tu, estudiante de matemáticas, colaborador de código abierto y desarrollador de apps.
+description: Tu Systems Lab es un laboratorio de investigación independiente fundado por Jason Tu que estudia cómo los agentes de programación autónomos depuran, verifican y mantienen software real a lo largo de varios días.
 ---
 
-Soy Jason Tu, estudiante de matemáticas y análisis de datos en The Ohio State University. Trabajo en tres cosas a la vez: investigación matemática, código de sistemas de código abierto en Rust y apps para plataformas Apple que hago porque quiero usarlas. De ahí ha salido una cuarta: las herramientas con las que trabajo con agentes de IA.
+Tu Systems Lab es un laboratorio de investigación independiente fundado por Jason Tu. Estudiamos cómo los agentes de programación autónomos depuran, verifican y mantienen software real durante periodos de varios días.
 
-Este sitio reúne el cuadro completo: lo que he hecho, lo que hago ahora y notas sobre cómo pienso y trabajo.
+El laboratorio parte del software que ya está en producción: el framework web hotaru para Rust y su crate MQTT, apps nativas para plataformas Apple y la infraestructura de agentes que Jason usa a diario. Esos repositorios son los bancos de pruebas.
+
+La pregunta de investigación es deliberadamente acotada: ¿puede un agente de programación mantener la corrección durante días de depuración, y no solo producir un parche impresionante en un único paso?

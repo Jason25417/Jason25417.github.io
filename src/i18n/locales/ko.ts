@@ -3,7 +3,7 @@ import type { Dictionary } from './en';
 const ko: Dictionary = {
   site: {
     description:
-      'Jason Tu — 수학을 공부하는 학생이자 오픈소스 기여자, 앱 개발자. 지금까지 만든 것, 지금 하고 있는 일, 그리고 일하는 방식에 대한 노트.',
+      'Tu Systems Lab — 자율 코딩 에이전트가 며칠에 걸쳐 실제 소프트웨어를 디버깅·검증·유지보수하는 방법을 연구하는 독립 연구실.',
   },
   a11y: {
     skip: '본문으로 건너뛰기',
@@ -12,6 +12,7 @@ const ko: Dictionary = {
   },
   nav: {
     home: '홈',
+    lab: '연구실',
     work: '작업',
     notes: '노트',
     now: '근황',

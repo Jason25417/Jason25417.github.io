@@ -21,6 +21,7 @@ Node 22.23 or newer is required.
 | Part of the site | Where its words live |
 |---|---|
 | Home introduction, Now, About | `src/content/pages/<language>/home.md`, `now.md`, `about.md` |
+| Lab research agenda | `src/data/lab.ts` (English and Chinese; other languages fall back to English) |
 | Work (one page per project) | `src/content/work/<language>/<id>.md`, plus facts in `src/data/work.ts` |
 | Notes | `src/content/notes/<language>/<name>.md` |
 | Menus, headings, short labels | `src/i18n/locales/<language>.ts` |

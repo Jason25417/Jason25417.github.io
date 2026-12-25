@@ -1008,6 +1008,129 @@ main {
   border-bottom-color: var(--rule-strong);
 }
 
+/* Lab */
+
+.lab-head .lede {
+  max-width: 58ch;
+}
+
+.lab-index .row {
+  padding-block: 2.1rem;
+}
+
+.lab-statement {
+  margin: 0;
+  max-width: 27ch;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 1.15rem + 1.05vw, 2rem);
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.lab-statement--small {
+  max-width: 34ch;
+  font-size: var(--text-xl);
+  line-height: 1.3;
+}
+
+.lab-prose {
+  margin: 0;
+  max-width: var(--measure);
+  color: var(--muted);
+}
+
+.lab-threads,
+.lab-artifacts {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lab-threads {
+  gap: 1.55rem;
+}
+
+.lab-threads > li {
+  display: grid;
+  gap: 0.3rem;
+  max-width: var(--measure);
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--rule);
+}
+
+.lab-threads > li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.lab-threads h3,
+.lab-artifacts h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+}
+
+.lab-threads p,
+.lab-artifacts p {
+  margin: 0;
+  max-width: var(--measure);
+  color: var(--muted);
+}
+
+.lab-artifacts > li {
+  display: grid;
+  gap: 0.5rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.lab-artifacts > li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.lab-artifact-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+}
+
+.lab-artifact-meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.02em;
+  color: var(--faint);
+}
+
+.lab-artifacts .links {
+  margin-top: 0.15rem;
+}
+
+.lab-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin: 0.35rem 0 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.02em;
+  color: var(--faint);
+}
+
+.lab-contact a {
+  overflow-wrap: anywhere;
+}
+
 /* Narrow screens */
 
 @media (max-width: 38rem) {
@@ -1060,6 +1183,10 @@ main {
 
   .empty {
     background-size: 24px 24px;
+  }
+
+  .lab-artifact-meta {
+    text-align: left;
   }
 }
 

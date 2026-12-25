@@ -3,7 +3,7 @@ import type { Dictionary } from './en';
 const zh: Dictionary = {
   site: {
     description:
-      'Jason Tu：数学系学生、开源贡献者、应用开发者。这里有我做过的东西、现在在做的事，以及关于我怎么工作的笔记。',
+      'Tu Systems Lab：一家独立研究实验室，研究自主 coding agent 如何跨多日周期，在真实软件上持续调试、验证与维护。',
   },
   a11y: {
     skip: '跳到正文',
@@ -12,6 +12,7 @@ const zh: Dictionary = {
   },
   nav: {
     home: '首页',
+    lab: '实验室',
     work: '作品',
     notes: '笔记',
     now: '近况',
